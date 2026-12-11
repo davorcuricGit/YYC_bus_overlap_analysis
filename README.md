@@ -1,4 +1,6 @@
-# Identifying Highly Overlapping Routes for Improved Efficiency in Open Calgary Data
+# Network Efficiency of Multi-modal Transit Networks in Open Calgary Data
+
+This repository contains analysis of Open Calgary's 
 
 An interactive Power BI dashboard that maps how Calgary Transit routes serve the city's stops and uses network analysis to find where routes overlap. Built entirely in **Power BI (Power Query + DAX)** from the City of Calgary's open GTFS data.
 

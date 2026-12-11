@@ -1,0 +1,13 @@
+scipy
+pandas
+matplotlib
+scikit-learn
+jupyter
+ipykernel
+numpy
+seaborn
+geopandas
+contextily
+networkx
+requests
+gtfs-realtime-bindings
