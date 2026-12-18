@@ -1,8 +1,12 @@
 # Network Efficiency of Multi-modal Transit Networks in Open Calgary Data
 
-This repository contains analysis of Open Calgary's 
+This repository contains various analyses related to Open Calgary's public transit data. 
 
-An interactive Power BI dashboard that maps how Calgary Transit routes serve the city's stops and uses network analysis to find where routes overlap. Built entirely in **Power BI (Power Query + DAX)** from the City of Calgary's open GTFS data.
+1. analysis.ipynb contains a network analysis of Calgary's public transit network using **geopandas**. This tests how interconnected Calgary's transit system is by measuring how riders can get from one area of the city to another.
+
+2. collect_realtime.ipynb collects real time GTFS data. This data will be used to study how delays in one part of transit system propagate to other parts (e.g., through the phenomena of **bunching**). This code is currently running and collecting data (Dec 17 2026)
+
+3. Below: A sample Power BI dashboard that maps how Calgary Transit routes serve the city's stops and uses network analysis to find where routes overlap. Built entirely in **Power BI (Power Query + DAX)** from the City of Calgary's open GTFS data.
 
 ▶ **Video walkthrough:**
 
