@@ -8,6 +8,28 @@ This repository contains various analyses related to Open Calgary's public trans
 
 3. Below: A sample Power BI dashboard that maps how Calgary Transit routes serve the city's stops and uses network analysis to find where routes overlap. Built entirely in **Power BI (Power Query + DAX)** from the City of Calgary's open GTFS data.
 
+
+## 1. How Well Connected Is Calgary?
+
+The usability of Calgary Transit is directly related to its accessibility. Figure shows that residential density is generally correlated with stop density.
+![CalgaryDensities](figures/CalgaryDensities.png)
+
+Spearman correlation analysis below shows this relationship is strong (correlation of 0.71). However, some areas may be over- or under-served by stops relative to their population density, which could be a signal suboptimal resource allocation. Outlier analysis (using Isolation Forests) can identify potential candidate communities that are over or under served. Such communities are shown below
+![CorrelationAnalysis](figures/outliers.png)
+
+The top five anomolous communities were:
+- DOWNTOWN COMMERCIAL CORE
+- DOWNTOWN WEST END
+- LOWER MOUNT ROYAL
+- COUNTRY HILLS VILLAGE
+- RUTLAND PARK
+
+Caution: Downtown areas are functionally destination hubs and so residential density is likely misleading here. As such, outlier detection should be considered a first step to identifying potential areas of under- or over-served parts of the city.
+
+### Network Analysis
+
+
+
 ▶ **Video walkthrough:**
 
 [![Video Summary](https://img.youtube.com/vi/WcPXZgR-nPw/0.jpg)](https://youtu.be/WcPXZgR-nPw)
